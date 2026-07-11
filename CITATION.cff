@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Agent Usage Mirror Field Guide
+message: Cite this field guide when adapting the agent usage review workflow.
+type: generic
+authors:
+  - family-names: Kumar
+    given-names: Ankit
+year: 2026
+license: MIT

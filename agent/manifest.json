@@ -1,0 +1,24 @@
+{
+  "name": "Agent Usage Mirror Field Guide",
+  "canonical_article_url": "https://ankitkumar3514.substack.com/p/agent-usage-mirror",
+  "public_repo_url": "https://github.com/ankitforce/agent-usage-mirror-field-guide",
+  "read_order": [
+    "README.md",
+    "docs/agent-usage-mirror.md",
+    "checklists/weekly-agent-usage-review.md",
+    "templates/agent-usage-log.example.md"
+  ],
+  "allowed_tasks": [
+    "summarize_usage_logs",
+    "identify_missing_fields",
+    "draft_rule_change",
+    "flag_unclear_data_boundaries"
+  ],
+  "excluded_data": [
+    "secrets",
+    "tokens",
+    "cookies",
+    "raw_customer_data",
+    "private_inbox_content"
+  ]
+}
